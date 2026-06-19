@@ -1,0 +1,17 @@
+return {
+  { "dasupradyumna/midnight.nvim", lazy = false, priority = 1000 },
+  { "ellisonleao/gruvbox.nvim", config = true },
+  { "catppuccin/nvim", name = "catppuccin" },
+  { "sainnhe/everforest" },
+  { "LazyVim/LazyVim", opts = { colorscheme = "base16-ayu-dark" } },
+  { "rebelot/kanagawa.nvim" },
+  { "kepano/flexoki-neovim" },
+  { "everviolet/nvim" },
+  { "nyoom-engineering/nyoom.nvim" },
+  { "mrtazz/molokai.vim" },
+  { "petrblaho/herald.vim" },
+  { "ember-tme/nvim" },
+  { "sponkurtus2/angelic.nvim" },
+  { "cpea2506/one_monokai.nvim" },
+  { "rebelot/kanagawa.nvim" },
+}
